@@ -1,0 +1,15 @@
+GEMINI CLEANING LOG
+====================================================
+Original rows        : 1842
+Rows sent to Gemini  : 1591
+Rows excluded        : 251
+
+REMOVAL REASONS
+----------------------------------------------------
+  - Removed 85 rows with out-of-range ratings (found values: [0, 6, 8, 9, 11, 13, 17, 18, 22, 31, 47, 49] — valid range is 1-5)
+  - Removed 157 rows shorter than 20 chars (names/single words)
+    Examples: ['Rohit Rishibanshi', 'Education sahu', 'Great.😃', 'Good application', 'Not yet experienced']
+  - Removed 9 duplicate reviews
+
+NOTE: This cleaning was applied ONLY for Gemini rating verification.
+All previous analysis (VADER, BERT, BERTopic) used the full original dataset.

@@ -1,0 +1,11 @@
+=== Training target: human final_label | Init: Phase 1 (bert_label) → Phase 2 (human) ===
+
+              precision    recall  f1-score   support
+
+    negative      0.538     0.824     0.651        17
+     neutral      0.000     0.000     0.000         6
+    positive      0.500     0.364     0.421        11
+
+    accuracy                          0.529        34
+   macro avg      0.346     0.396     0.357        34
+weighted avg      0.431     0.529     0.462        34
